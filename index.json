@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BL",
+  "name": "Saint Barth\u00e9lemy"
+ },
+ "at": "2026-12-05T08:27:15Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 359,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 359,
+   "bytes": 26960
+  }
+ ],
+ "bytes": 26960,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 59,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 59,
+    "bytes": 4506
+   }
+  ],
+  "bytes": 4506,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bl",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
